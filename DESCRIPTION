@@ -1,0 +1,11 @@
+Package: mscp
+Type: Package
+Title: Multi-sample circular binary segmentation with p-value or BIC based model selection
+Version: 1.0
+Date: 2011-08-09
+Author: Nancy R. Zhang <nzh@wharton.upenn.edu>
+Maintainer: David J. H. Shih <djh.shih@gmail.com>
+Description: Multi-sample segmentation. Given a data matrix of aligned random sequences, the goal is to provide a joint segmentation based on a shared change-point model. The motivating applications come from DNA copy number analysis in biology.
+License: Unknown
+LazyLoad: yes
+Depends: fields
